@@ -42,9 +42,12 @@ coverage.xml
 htmlcov/
 
 # PyTorch / ML
-*.pth
-*.pt
-*.ckpt
+# Uncomment below if you want to exclude model files
+# *.pth
+# *.pt
+# *.ckpt
+
+# Model archives (if too large)
 *.pkl
 *.pickle
 *.npy
@@ -52,16 +55,13 @@ htmlcov/
 *.h5
 *.onnx
 
-# Datasets (Large files)
-Dataset/
-ml/datasets/
-!ml/datasets/.gitkeep
-!ml/datasets/split/.gitkeep
-!ml/datasets/processed/.gitkeep
 
-# Embeddings
+
+# Embeddings (generated - can be recreated)
 ml/embeddings/
 !ml/embeddings/.gitkeep
+
+# Raw Dataset is included (170MB is acceptable)
 
 # Inference results
 inference_results.txt
