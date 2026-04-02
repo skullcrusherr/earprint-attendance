@@ -1,0 +1,128 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+htmlcov/
+
+# PyTorch / ML
+*.pth
+*.pt
+*.ckpt
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.h5
+*.onnx
+
+# Datasets (Large files)
+Dataset/
+ml/datasets/
+!ml/datasets/.gitkeep
+!ml/datasets/split/.gitkeep
+!ml/datasets/processed/.gitkeep
+
+# Embeddings
+ml/embeddings/
+!ml/embeddings/.gitkeep
+
+# Inference results
+inference_results.txt
+*.csv
+ml/inference/output/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+ear_attendance.db
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+build/
+
+# Frontend Build
+frontend/dist/
+frontend/build/
+frontend/.vite-temp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# Git
+.git/
+
+# OS
+Thumbs.db
+.AppleDouble
+.LSOverride
+.DS_Store
+
+# Uploads (User uploaded files)
+app/uploads/
+!app/uploads/students/.gitkeep
+!app/uploads/attendance/.gitkeep
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+.env
+
+# IDE specific
+.vscode/settings.json
+.vscode/launch.json
+.vscode/extensions.json
+
+# Package managers
+poetry.lock
+Pipfile.lock
